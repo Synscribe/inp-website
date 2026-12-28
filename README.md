@@ -53,7 +53,7 @@ pnpm launch:audit --url https://example.com --mode production
 - Phase 0 foundation: implemented.
 - Phase 1 homepage: implemented with one `/contact` action, a stack trust bar, shared positioning sentence, reordered existing sections, FAQ, and close. Customer-proof sections stay omitted until real inputs exist; see `docs/recipes/homepage.md`.
 - shadcn/ui: configured with the `base-nova` style; only the Button, Card, and Badge primitives used by current pages are checked in.
-- PostHog: included through `src/instrumentation-client.ts`; add its token to activate it or delete the file and dependency.
+- PostHog: included through `src/instrumentation-client.ts`; add its token to activate pageviews and server-side `markdown_served` events for AI agent requests, or follow `docs/recipes/posthog.md` to remove it.
 - Privacy and terms: safe noindex scaffolds only. They deliberately block production until replaced and reviewed.
 - Uses: the grouped `/uses` hub and four JSON-backed detail pages are implemented. Heroes and capability rows share one validated `visualId` contract that resolves project React visuals or owned images through the shared resolver and thin `UseCaseVisual` wrapper; see `docs/recipes/use-cases.md`.
 - Visual workshop and launch assets: an exact server-only allow value exposes `/dev`, the full `/dev/visuals` inventory, and three template launch frames at `/dev/launch-assets`. `pnpm launch:assets` builds the production app and exports exact reduced-motion PNGs to `artifacts/launch-assets`; see `docs/recipes/launch-assets.md`.
