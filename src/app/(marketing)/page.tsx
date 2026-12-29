@@ -208,7 +208,11 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
-          <PillLink href="/our-works" label="view more" variant="inline" />
+          <PillLink
+            href="/our-works"
+            label="see all our work"
+            variant="inline"
+          />
         </section>
       </main>
 
